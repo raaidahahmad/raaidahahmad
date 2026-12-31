@@ -19,7 +19,7 @@ I’m particularly interested in model behaviour, especially how performance cha
 
 ## Machine Learning
 
-### [Anomaly Detection Service](https://github.com/Raee1sah/model-to-production-anomaly-detection)
+### [Anomaly Detection Service](https://github.com/raaidahahmad/model-to-production-anomaly-detection)
 
 #### The problem
 
@@ -50,13 +50,13 @@ In an industrial setting, those two errors have different consequences. Unnecess
 
 - **Technology:** Python, scikit-learn, FastAPI, SQLite, MLflow, Streamlit, Docker and GitHub Actions.
 - **Implementation:** One command starts the API service, monitoring components and dashboard.
-- **Explore:** [Source code](https://github.com/Raee1sah/model-to-production-anomaly-detection) · [System architecture](https://github.com/Raee1sah/model-to-production-anomaly-detection/blob/main/docs/architecture.png) · [Dashboard](https://github.com/Raee1sah/model-to-production-anomaly-detection/blob/main/docs/dashboard.png)
+- **Explore:** [Source code](https://github.com/raaidahahmad/model-to-production-anomaly-detection) · [System architecture](https://github.com/raaidahahmad/model-to-production-anomaly-detection/blob/main/docs/architecture.png) · [Dashboard](https://github.com/raaidahahmad/model-to-production-anomaly-detection/blob/main/docs/dashboard.png)
 
 <sub>The factory environment and sensor data are simulated.</sub>
 
 ## Software Engineering
 
-### [Habit Tracker](https://github.com/Raee1sah/oofpp-habit-tracker)
+### [Habit Tracker](https://github.com/raaidahahmad/oofpp-habit-tracker)
 
 #### The problem
 
@@ -83,7 +83,7 @@ I also implemented automated tests to check the application’s operations and v
 
 - **Technology:** Python and SQLite. No third-party dependencies.
 - **Testing:** 32 automated tests.
-- **Explore:** [Source code](https://github.com/Raee1sah/oofpp-habit-tracker)
+- **Explore:** [Source code](https://github.com/raaidahahmad/oofpp-habit-tracker)
 
 ## Approach
 
