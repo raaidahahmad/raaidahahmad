@@ -10,11 +10,11 @@ I like working through problems from the data itself: understanding what is happ
 I’m particularly interested in model behaviour, especially how performance changes when data distributions shift, where models make mistakes and whether an intervention actually improves the result.
 
 <p align="center">
-  <a href="#machine-learning">Machine Learning</a> &nbsp;·&nbsp;
-  <a href="#software-engineering">Software Engineering</a> &nbsp;·&nbsp;
-  <a href="#approach">Approach</a> &nbsp;·&nbsp;
-  <a href="#technical-stack">Technical Stack</a> &nbsp;·&nbsp;
-  <a href="#about-me">About</a>
+  <a href="#user-content-machine-learning">Machine Learning</a> &nbsp;·&nbsp;
+  <a href="#user-content-software-engineering">Software Engineering</a> &nbsp;·&nbsp;
+  <a href="#user-content-approach">Approach</a> &nbsp;·&nbsp;
+  <a href="#user-content-technical-stack">Technical Stack</a> &nbsp;·&nbsp;
+  <a href="#user-content-about-me">About</a>
 </p>
 
 ## Machine Learning
