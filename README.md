@@ -3,7 +3,7 @@
   <img src="images/header.svg" alt="Raaidah Ahmad. Building and evaluating data-driven systems. Data Science, Machine Learning, Software. A chart of model performance under sensor drift shows the rolling false positive rate rising after drift is detected and falling to zero once the model is retrained." width="100%">
 </picture></p>
 
-I’m a Data Scientist based in Lagos, Nigeria. My work spans data analysis, machine learning and software development.
+I’m a Data Scientist. My work spans data analysis, machine learning and software development.
 
 I like working through problems from the data itself: understanding what is happening, exploring possible explanations, developing a solution and evaluating the outcome.
 
